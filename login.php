@@ -1,0 +1,1 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MAKS Login</title><link rel="stylesheet" href="style.css"><main class="wrap section"><h1>Academy login</h1><p>The academy portal will be connected later.</p><a class="btn" href="index.php">Return to website</a></main></html>
